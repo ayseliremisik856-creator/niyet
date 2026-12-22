@@ -10,3 +10,4 @@ const cases=[
 ]
 for(const [q,id] of cases)assert.equal(choose(q)?.id??null,id,q)
 console.log(cases.length+' niyet testi geçti')
+assert.equal(choose('Tek bir ilgi alanı seç').id,'single');assert.equal(choose('3 seçenek arasında birini seç').id,'single')
