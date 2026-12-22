@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Niyet • Bileşen atölyesi</title><link rel="stylesheet" href="style.css"></head>
+<body><header><nav><strong><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#5b40db"/><path d="M8 23V9l16 14V9" fill="none" stroke="white" stroke-width="4" stroke-linejoin="round"/></svg>Niyet</strong><span> Bileşen atölyesi</span><button id="clear">↺ &nbsp; Sıfırla</button></nav></header>
+<main><h1>Kullanıcı ne yapmak istiyor?</h1><p>Görevi bir cümleyle anlat. Önerilen bileşeni sağdaki örnekte dene.</p>
+<div class="grid"><section class="left"><label for="intent">Kullanıcı niyeti</label>
+<form><textarea maxlength="280" rows="3" id="intent" required>Kullanıcı birden fazla ilgi alanı seçmek istiyor.</textarea>
+<button class="primary">Bileşen seç <span>→</span></button></form>
+<h2>Örnek niyetler</h2><div id="examples"></div></section>
+<section class="right"><div class="bar"><b>Canlı önizleme</b><small>● &nbsp; Etkileşimli</small></div>
+<div class="stage"><div id="sample"></div></div>
+<div class="info" aria-live="polite"><div id="kind"></div><h2 id="name"></h2><p id="reason"></p></div></section></div>
+<footer>MYAZ381 &nbsp; / &nbsp; Aysel İrem Işık <span>Türkçe kurallar · Veriler bu cihazda kalır</span></footer></main>
+<script src="engine.js"></script><script src="app.js"></script></body></html>
