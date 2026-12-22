@@ -4,7 +4,7 @@ function normalizeTR(s){
 }
 const rules=[
  ['confirm',/silmek|silinsin|kaldir|geri alinamaz|hesabi sil|iptal et|kalici sil/,'Geri alınması zor bir işlem için açık onay gerekir.'],
- ['range',/aralik|arasinda|kaydir|minimum|maksimum|ses seviye|parlaklik|butce|fiyat sinir/,'Bir sınırı ayarlarken değeri ve iki ucu birlikte görmek gerekir.'],
+ ['range',/aralik|arasinda\b|kaydir|minimum|maksimum|ses seviye|parlaklik|butce|fiyat sinir/,'Bir sınırı ayarlarken değeri ve iki ucu birlikte görmek gerekir.'],
  ['date',/tarih|takvim|randevu|hangi gun/,'Gün, ay ve yıl tek bir tarih alanında doğrulanabilir.'],
  ['multi',/birden (cok|fazla)|coklu|istedigi kadar|birkac|bir kac|en az iki|favorileri|ilgi alan|tumunu|hepsini/,'Bağımsız seçeneklerin birkaçı aynı anda işaretlenebilir.'],
  ['toggle',/acip kapa|ac kapa|kapatip ac|acilsin|devre disi|etkinlestir|bildirimleri ac|karanlik mod|anahtar/,'İki durumlu bir ayarın etkisi hemen görülür.'],
@@ -23,3 +23,4 @@ function choose(input){
  return {id:result[0],reason:result[2],signal:s.match(result[1])?.[0]||count+' seçenek'}
 }
 if(typeof module!=='undefined')module.exports={choose}
+
